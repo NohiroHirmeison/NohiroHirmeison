@@ -1,77 +1,108 @@
 {
   "$schema": "./profile.schema.json",
   "profile": {
-    "name": "Your Name",
-    "username": "yourusername",
-    "headline": "AI Engineer & Product Builder",
-    "affiliation": "Your University or Company",
-    "location": "City, Country",
-    "status": "Learning / Building / Shipping",
+    "name": "Nohiro Hazel Nayottama Rafid Hirmeison",
+    "username": "NohiroHirmeison",
+    "headline": "Cybersecurity Student | VAPT",
+    "affiliation": "Batam State Polytechnic",
+    "location": "Batam City, Indonesia",
+    "status": "Learning / Building / Securing",
     "about": [
-      "I build practical systems at the intersection of artificial intelligence, software engineering, and products people can trust.",
-      "My work combines technical exploration with a builder mindset: understand the problem, test the system, and share what actually works."
+      "I am a Cybersecurity student focused on VAPT, SIEM, and Network Security.",
+      "I build practical security projects through web assessments, SIEM deployment, and secure network design."
     ]
   },
   "research": {
-    "primary": "AI Agents",
-    "direction": "Reliable autonomous systems",
-    "themes": "Tool use / evaluation / human control",
-    "narrative": "I am interested in systems that can observe state, use tools, evaluate outcomes, and take bounded actions with clear evidence and human oversight."
+    "primary": "Cybersecurity",
+    "direction": "Offensive and Defensive Security",
+    "themes": "VAPT / SIEM / Network Security",
+    "narrative": "I study offensive security while improving security monitoring and secure network architecture."
   },
   "focus": [
     {
-      "name": "AI Agents",
-      "description": "Autonomous workflows, tool use, evaluation, and reliable agent behavior."
+      "name": "VAPT",
+      "description": "Web application security testing based on OWASP methodologies."
     },
     {
-      "name": "Applied AI",
-      "description": "Turning model capabilities into useful and testable software systems."
+      "name": "SIEM",
+      "description": "Centralized log collection, monitoring, and threat detection."
     },
     {
-      "name": "Developer Tools",
-      "description": "Better workflows for building, testing, and operating modern software."
+      "name": "Network Security",
+      "description": "Secure network design using VLANs, firewalls, IDS, and VPN."
     }
   ],
   "projects": [
     {
-      "name": "Project One",
-      "url": "https://github.com/yourusername/project-one",
+      "name": "Digital VAPT",
+      "url": "https://github.com/NohiroHirmeison/project-one",
       "homepage": "",
-      "focus": "Primary project focus",
-      "summary": "A concise explanation of what the project does and why it matters.",
-      "heroLabel": "Primary build"
+      "focus": "VAPT",
+      "summary": "Performed VAPT on a digital asset e commerce platform and documented security findings with remediation recommendations.",
+      "heroLabel": "VAPT"
     },
     {
-      "name": "Project Two",
-      "url": "https://github.com/yourusername/project-two",
+      "name": "School VAPT",
+      "url": "https://github.com/NohiroHirmeison/project-two",
       "homepage": "",
-      "focus": "Secondary project focus",
-      "summary": "A second project that supports the professional direction of this profile.",
-      "heroLabel": "Active system"
+      "focus": "VAPT",
+      "summary": "Performed VAPT on a local web application and WordPress based school website using OWASP testing practices.",
+      "heroLabel": "VAPT"
+    },
+    {
+      "name": "SIEM Network",
+      "url": "https://github.com/NohiroHirmeison/project-one",
+      "homepage": "",
+      "focus": "Network Security",
+      "summary": "Designed VLAN segmentation, pfSense firewall, Snort IDS IPS, and VPN connectivity for a SIEM environment.",
+      "heroLabel": "NetSec"
+    },
+    {
+      "name": "Well SIEM",
+      "url": "https://github.com/NohiroHirmeison/project-one",
+      "homepage": "",
+      "focus": "SIEM",
+      "summary": "Built a SIEM platform using Wazuh, Graylog, Grafana, Discord alerts, VLANs, and VPN connectivity.",
+      "heroLabel": "SIEM"
     }
   ],
   "techStack": [
-    "TypeScript",
-    "Next.js",
-    "Python",
-    "PostgreSQL",
-    "Playwright"
+    "Burp Suite",
+    "OWASP WSTG",
+    "OWASP Top 10",
+    "Nmap",
+    "SQLMap",
+    "Wazuh",
+    "Graylog",
+    "Grafana",
+    "Docker",
+    "Linux",
+    "pfSense",
+    "Snort",
+    "OPNsense"
   ],
   "links": [
     {
       "label": "GitHub",
-      "value": "yourusername",
-      "url": "https://github.com/yourusername",
+      "value": "NohiroHirmeison",
+      "url": "https://github.com/NohiroHirmeison",
       "logo": "github",
       "color": "0B1220"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "Visit",
+      "url": "https://www.linkedin.com/in/nohirohirmeison/",
+      "logo": "linkedin",
+      "color": "0891B2"
     }
   ],
   "activity": {
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   "appearance": {
-    "palette": "signal"
+    "palette": "ocean"
   },
-  "footer": "Building thoughtful systems and sharing what works."
+  "footer": "Learning through practical cybersecurity projects and sharing knowledge."
 }

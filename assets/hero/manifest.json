@@ -1,0 +1,10 @@
+{
+  "generator": "agent-console-v1",
+  "version": "fd313779",
+  "assets": {
+    "desktopDark": "agent-console-fd313779-dark.svg",
+    "desktopLight": "agent-console-fd313779-light.svg",
+    "mobileDark": "agent-console-fd313779-mobile-dark.svg",
+    "mobileLight": "agent-console-fd313779-mobile-light.svg"
+  }
+}
